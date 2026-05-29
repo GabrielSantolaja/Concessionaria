@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Site premium para concessionária de motos e carros, com foco em performance visual e conversão de clientes." />
+  <title>Rota Prime Motors | Motos e Carros Premium</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise-layer" aria-hidden="true"></div>
+  <div class="spotlight" aria-hidden="true"></div>
+
+  <header class="header">
+    <a href="#" class="brand" aria-label="Rota Prime Motors">
+      <span class="brand-mark">RPM</span>
+      <span class="brand-text">Rota Prime Motors</span>
+    </a>
+
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav">
+      <a href="#estoque">Estoque</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#contato" class="cta-small">Solicitar projeto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero reveal">
+      <p class="hero-tag">Conceito digital para concessionárias de alto impacto</p>
+      <h1>
+        Sites que vendem
+        <span>mais motos</span>
+        e elevam sua marca.
+      </h1>
+      <p class="hero-text">
+        Transforme sua concessionária em uma vitrine digital premium com visual agressivo,
+        navegação rápida e foco em conversão real de leads.
+      </p>
+      <div class="hero-actions">
+        <a href="#contato" class="btn btn-primary">Quero um site assim</a>
+        <a href="#estoque" class="btn btn-ghost">Ver demo de estoque</a>
+      </div>
+
+      <div class="stats">
+        <article>
+          <strong data-count="73">0</strong>
+          <span>Leads gerados/mês</span>
+        </article>
+        <article>
+          <strong data-count="88">0</strong>
+          <span>Foco em motos no catálogo</span>
+        </article>
+        <article>
+          <strong data-count="2">0</strong>
+          <span>Segundos para encantar</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="estoque" class="inventory reveal">
+      <div class="section-head">
+        <p class="kicker">Estoque interativo</p>
+        <h2>Motos em destaque, carros sob medida.</h2>
+      </div>
+
+      <div class="filters" role="tablist" aria-label="Filtrar estoque">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Tudo</button>
+        <button class="filter-btn" data-filter="moto" role="tab" aria-selected="false">Motos</button>
+        <button class="filter-btn" data-filter="moto-baixa" role="tab" aria-selected="false">Baixa cilindrada</button>
+        <button class="filter-btn" data-filter="moto-media" role="tab" aria-selected="false">Média cilindrada</button>
+        <button class="filter-btn" data-filter="moto-alta" role="tab" aria-selected="false">Alta cilindrada</button>
+        <button class="filter-btn" data-filter="carro" role="tab" aria-selected="false">Carros</button>
+        <button class="filter-btn" data-filter="carro-popular" role="tab" aria-selected="false">Carros populares</button>
+      </div>
+
+      <div class="grid">
+        <article class="card" data-type="moto" data-segment="moto-alta">
+          <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1200&q=80" alt="Moto esportiva preta" />
+          <div class="card-body">
+            <p class="chip">Alta cilindrada</p>
+            <h3>ZXR 900 Shadow</h3>
+            <p>Design agressivo, painel digital e destaque para clientes de perfil esportivo.</p>
+            <span>A partir de R$ 89.900</span>
+          </div>
+        </article>
+
+        <article class="card" data-type="moto" data-segment="moto-alta">
+          <img src="https://images.unsplash.com/photo-1609630875171-b1321377ee65?auto=format&fit=crop&w=1200&q=80" alt="Moto clássica cromada" />
+          <div class="card-body">
+            <p class="chip">Alta cilindrada</p>
+            <h3>Iron 1200 Roadline</h3>
+            <p>Perfil custom com presença forte para quem busca estilo premium.</p>
+            <span>A partir de R$ 76.500</span>
+          </div>
+        </article>
+
+        <article class="card" data-type="moto" data-segment="moto-media">
+          <img src="https://images.unsplash.com/photo-1580310614729-ccd69652491d?auto=format&fit=crop&w=1200&q=80" alt="Moto adventure amarela" />
+          <div class="card-body">
+            <p class="chip">Média cilindrada</p>
+            <h3>Trail XR 700</h3>
+            <p>Ideal para viagens e aventura com ótimo custo-benefício no segmento trail.</p>
+            <span>A partir de R$ 64.300</span>
+          </div>
+        </article>
+
+        <article class="card" data-type="moto" data-segment="moto-media">
+          <img src="https://images.unsplash.com/photo-1591637333184-19aa84b3e01f?auto=format&fit=crop&w=1200&q=80" alt="Moto naked média cilindrada" />
+          <div class="card-body">
+            <p class="chip">Média cilindrada</p>
+            <h3>Naked 500 Urban</h3>
+            <p>Perfeita para uso urbano com visual moderno e manutenção equilibrada.</p>
+            <span>A partir de R$ 42.900</span>
+          </div>
+        </article>
+
+        <article class="card" data-type="moto" data-segment="moto-baixa">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.ZLtGIeS6LKS0ze3tBN_u7wHaE8?r=0&cb=thfc1falcon&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Moto street vermelha" />
+          <div class="card-body">
+            <p class="chip">Baixa cilindrada</p>
+            <h3>Street 160 Flex</h3>
+            <p>Moto popular para dia a dia, econômica e muito procurada no varejo.</p>
+            <span>A partir de R$ 16.900</span>
+          </div>
+        </article>
+
+        <article class="card" data-type="moto" data-segment="moto-baixa">
+          <img src="https://cdn.autopapo.com.br/box/uploads/2023/02/03151019/5f8a4323c.jpg" alt="Scooter urbana" />
+          <div class="card-body">
+            <p class="chip">Baixa cilindrada</p>
+            <h3>Scooter City 125</h3>
+            <p>Scooter popular com câmbio automático para mobilidade urbana prática.</p>
+            <span>A partir de R$ 14.700</span>
+          </div>
+        </article>
+
+        <article class="card" data-type="moto" data-segment="moto-popular moto-baixa">
+          <img src="https://www.comotohonda.mx/wp-content/uploads/2022/12/GL150_CARGO_360_1.png" alt="Moto utilitaria para carga" />
+          <div class="card-body">
+            <p class="chip">Moto popular</p>
+            <h3>Work 150 Cargo</h3>
+            <p>Modelo robusto para trabalho e entregas, com grande procura mensal.</p>
+            <span>A partir de R$ 13.800</span>
+          </div>
+        </article>
+
+        <article class="card" data-type="moto" data-segment="moto-popular moto-media">
+          <img src="https://barton-motors.pl/application/files/6616/4915/3211/IMG_3759.jpg" alt="Moto street azul" />
+          <div class="card-body">
+            <p class="chip">Moto popular</p>
+            <h3>Street 300 Tour</h3>
+            <p>Versátil para cidade e estrada curta, ideal para o público jovem.</p>
+            <span>A partir de R$ 24.500</span>
+          </div>
+        </article>
+
+        <article class="card" data-type="carro" data-segment="carro-popular">
+          <img src="https://cdn.autopapo.com.br/box/uploads/2021/02/10101400/honda-city-hatchback-2021.jpg" alt="Carro hatch vermelho" />
+          <div class="card-body">
+            <p class="chip">Carro popular</p>
+            <h3>City Hatch 1.0</h3>
+            <p>Hatch econômico para primeiro carro com alta saída em concessionária.</p>
+            <span>A partir de R$ 69.900</span>
+          </div>
+        </article>
+
+        <article class="card" data-type="carro" data-segment="carro-popular">
+          <img src="https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&w=1200&q=80" alt="Sedan prata" />
+          <div class="card-body">
+            <p class="chip">Carro popular</p>
+            <h3>Sedan Plus 1.6</h3>
+            <p>Conforto familiar com custo de manutenção competitivo no mercado.</p>
+            <span>A partir de R$ 84.300</span>
+          </div>
+        </article>
+
+        <article class="card" data-type="carro" data-segment="carro-popular">
+          <img src="https://www.usnews.com/object/image/00000182-a542-dc41-a1db-a56f3e0f0000/2019_INFINITI_QX50___Exterior_Photo_14_Cropped.jpg?update-time=&size=responsive640" alt="SUV compacto branco" />
+          <div class="card-body">
+            <p class="chip">Carro popular</p>
+            <h3>SUV Compact X</h3>
+            <p>SUV de entrada com visual atual, ótimo para famílias e uso urbano.</p>
+            <span>A partir de R$ 97.800</span>
+          </div>
+        </article>
+
+        <article class="card" data-type="carro" data-segment="carro-popular">
+          <img src="https://images.carexpert.com.au/resize/3000/-/app/uploads/2022/11/2023-honda-civic-type-r-14.jpg" alt="Honda Civic" />
+          <div class="card-body">
+            <p class="chip">Carro popular</p>
+            <h3>Honda Civic</h3>
+            <p>Modelo compacto com excelente consumo para uso diário na cidade.</p>
+            <span>A partir de R$ 63.900</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="servicos" class="services reveal">
+      <div class="section-head">
+        <p class="kicker">O que você entrega</p>
+        <h2>Um projeto pensado para vender e impressionar.</h2>
+      </div>
+      <div class="service-list">
+        <article>
+          <h3>Visual fora do comum</h3>
+          <p>Identidade forte, tipografia marcante e layout com cara de marca premium.</p>
+        </article>
+        <article>
+          <h3>Catálogo vivo</h3>
+          <p>Atualização simples de motos e carros para manter a vitrine sempre nova.</p>
+        </article>
+        <article>
+          <h3>Captação de leads</h3>
+          <p>Botões estratégicos para WhatsApp e formulário com foco em conversão.</p>
+        </article>
+        <article>
+          <h3>Performance mobile</h3>
+          <p>Experiência veloz no celular, onde o cliente realmente pesquisa e decide.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experiencia" class="showcase reveal">
+      <div class="section-head">
+        <p class="kicker">Experiência digital</p>
+        <h2>Depoimentos que reforçam confiança.</h2>
+      </div>
+
+      <div class="testimonial-box">
+        <button class="arrow prev" aria-label="Depoimento anterior">&#10094;</button>
+        <div class="testimonial-track">
+          <article class="testimonial active">
+            <p>"Em 30 dias o site virou nosso principal canal de contato para venda de motos."</p>
+            <h4>Ricardo M.</h4>
+            <span>Concessionária de Motos</span>
+          </article>
+          <article class="testimonial">
+            <p>"Layout diferenciado e conversão alta. O cliente sente padrão premium desde a primeira dobra."</p>
+            <h4>Amanda S.</h4>
+            <span>Loja Multimarcas</span>
+          </article>
+          <article class="testimonial">
+            <p>"O catálogo online valorizou nosso estoque e acelerou muito as negociações no WhatsApp."</p>
+            <h4>Felipe T.</h4>
+            <span>Revenda de Seminovos</span>
+          </article>
+        </div>
+        <button class="arrow next" aria-label="Próximo depoimento">&#10095;</button>
+      </div>
+    </section>
+
+    <section id="contato" class="contact reveal">
+      <h2>Pronto para entregar um site inesquecível para seu cliente?</h2>
+      <p>Use este modelo como base para vender projetos de concessionárias com assinatura premium.</p>
+      <a class="btn btn-primary" href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer">
+        Chamar no WhatsApp
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Rota Prime Motors • Modelo de vitrine digital para concessionária</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
